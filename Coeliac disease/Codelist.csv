@@ -1,0 +1,24 @@
+﻿MedCodeId,Observations,OriginalReadCode,CleansedReadCode,Term,SnomedCTConceptId,SnomedCTDescriptionId,Release,EmisCodeCategoryId
+656764100,1,^ESCTCO656764,,Coeliac crisis,396330006,1772802010,,31
+656767100,19,^ESCTCE656767,,Celiac disease,396331005,1774089018,,32
+656768100,44,^ESCTCD656768,,CD - Coeliac disease,396331005,1783556014,,32
+656772100,6,^ESCTCO656772,,Coeliac syndrome,396331005,1783560012,,32
+656773100,1,^ESCTCD656773,,CD - Celiac disease,396331005,1783948015,,32
+656782100,21,^ESCTGL656782,,Gluten-sensitive enteropathy,396331005,1785542014,,32
+,,,,,,,,
+154798010,2,B6157,B615700,"Hodgkin's disease, mixed cellularity of spleen",93509007,154798010,,32
+154811011,15,B6147,B614700,"Hodgkin's disease, nodular sclerosis of spleen",93518009,154811011,,32
+215913019,52,BBj3,BBj3.00,"Hodgkin lymphoma, lymphocyte depletion",112687003,199800013,,32
+215914013,1594,BBj6,BBj6.00,"Hodgkin lymphoma, nodular sclerosis",52248008,198368015,,32
+289799010,432,B6273,B627300,Diffuse non-Hodgkin's small cell (diffuse) lymphoma,188674006,289799010,,32
+289801013,13,B6274,B627400,Diffuse non-Hodgkin's small cleaved cell (diffuse) lymphoma,188675007,289801013,,32
+289812013,208,B6278,B627800,Diffuse non-Hodgkin's lymphoma undifferentiated (diffuse),188679001,289812013,,32
+289813015,522,B627B,B627B00,Other types of follicular non-Hodgkin's lymphoma,308121000,451429010,,32
+,,,,,,,,
+288671018,480,B13y,B13y.00,Malignant neoplasm of other specified sites of colon,363406005,482611019,,32
+403682011,108428,B13z,B13z.00,Malignant tumour of colon,363406005,482611019,,32
+624499100,64,^ESCTMA624499,,Malignant tumor of colon,363406005,482612014,,32
+726331000,302775,B13,B13..00,Malignant neoplasm of colon,363406005,3446619012,,32
+624499100,64,^ESCTMA624499,,Malignant tumor of colon,363406005,482612014,,32
+624500100,317,^ESCTCA624500,,CA - Cancer of colon,363406005,1228535013,,32
+624501100,1193,^ESCTCA624501,,Cancer of colon,363406005,1228536014,,32
